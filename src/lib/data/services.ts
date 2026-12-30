@@ -1,0 +1,206 @@
+export const services = [
+  {
+    id: "stroke-rehabilitation",
+    slug: "stroke-rehabilitation",
+    title: "Stroke Rehabilitation",
+    shortDescription: "Specialized paralysis recovery and neuro-rehabilitation to restore movement and independence after stroke.",
+    fullDescription: "Our stroke rehabilitation program provides comprehensive, evidence-based care for individuals recovering from stroke. Our multidisciplinary approach combines neurological physiotherapy, task-specific training, and functional retraining to maximize recovery potential. We focus on neuroplasticity-driven interventions to help you regain movement, balance, speech, and daily living skills.",
+    icon: "Brain",
+    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80&auto=format",
+    benefits: [
+      "Improved motor control and movement patterns",
+      "Enhanced balance and gait stability",
+      "Recovery of upper and lower limb function",
+      "Increased independence in daily activities",
+      "Reduced spasticity and muscle tone abnormalities",
+      "Better coordination and fine motor skills",
+      "Personalized home exercise program for continued progress",
+    ],
+    process: [
+      { step: 1, title: "Neurological Assessment", description: "Comprehensive evaluation of motor function, sensation, balance, cognition, and functional status using standardized scales." },
+      { step: 2, title: "Goal Setting & Care Plan", description: "Collaborative goal setting with patient and family, creating a tailored rehabilitation plan targeting specific deficits." },
+      { step: 3, title: "Intensive Neuro-Rehab", description: "Task-specific training, constraint-induced movement therapy, gait training, and neuroplasticity-based interventions." },
+      { step: 4, title: "Community Reintegration", description: "Functional training for real-world activities, home modification advice, and long-term self-management strategies." },
+    ],
+    faqs: [
+      { question: "How soon after stroke should rehabilitation start?", answer: "Early mobilization typically begins within 24-48 hours post-stroke once medically stable. The first 3-6 months offer the greatest recovery potential, but improvements can continue for years." },
+      { question: "Can stroke rehabilitation help with speech and swallowing?", answer: "Yes, our program coordinates with speech-language pathologists for aphasia, dysarthria, and dysphagia management as part of comprehensive care." },
+      { question: "What outcomes can I expect?", answer: "Outcomes vary by stroke severity and location. Most patients see meaningful functional improvements with consistent therapy, especially when started early." },
+    ],
+    category: "neuro-rehab",
+  },
+  {
+    id: "post-fracture-stiffness",
+    slug: "post-fracture-stiffness",
+    title: "Post Fracture Stiffness",
+    shortDescription: "Joint stiffness, frozen shoulder, and mobility recovery after fractures or cast removal.",
+    fullDescription: "Post-fracture stiffness is a common complication that can persist long after bone healing. Our specialized program addresses joint contractures, muscle atrophy, and movement limitations through progressive mobilization techniques. We combine manual therapy, progressive loading, and functional retraining to restore full range of motion and strength.",
+    icon: "Bone",
+    image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&q=80&auto=format",
+    benefits: [
+      "Restored joint range of motion and flexibility",
+      "Reduced pain and swelling in affected joints",
+      "Rebuilding of muscle strength and endurance",
+      "Improved functional movement patterns",
+      "Prevention of long-term joint contractures",
+      "Faster return to work and recreational activities",
+      "Customized home program for ongoing maintenance",
+    ],
+    process: [
+      { step: 1, title: "Post-Fracture Assessment", description: "Evaluation of fracture healing status, joint ROM, muscle strength, swelling, and functional limitations after cast removal." },
+      { step: 2, title: "Mobilization & Edema Control", description: "Gentle joint mobilizations, manual edema mobilization, and progressive passive/active-assisted range of motion exercises." },
+      { step: 3, title: "Progressive Strengthening", description: "Graduated resistance training, proprioceptive exercises, and functional task training to rebuild strength and coordination." },
+      { step: 4, title: "Advanced Functional Training", description: "Sport/work-specific drills, impact loading progression, and discharge with comprehensive home exercise program." },
+    ],
+    faqs: [
+      { question: "When can I start therapy after my cast is removed?", answer: "Therapy typically begins immediately after cast removal once the fracture is clinically and radiographically healed, usually 6-8 weeks post-injury." },
+      { question: "Will moving the joint damage the healing bone?", answer: "No. Once your doctor confirms adequate bone healing, controlled movement is essential to prevent stiffness and promote bone remodeling." },
+      { question: "How long does it take to regain full motion?", answer: "Most patients regain functional range of motion within 8-12 weeks of consistent therapy, though severe cases may take longer." },
+    ],
+    category: "musculoskeletal",
+  },
+  {
+    id: "post-joint-replacement-rehab",
+    slug: "post-joint-replacement-rehab",
+    title: "Post Knee/Hip Replacement Rehabilitation",
+    shortDescription: "Post-operation recovery for knee & hip replacement surgeries to help you walk pain-free faster.",
+    fullDescription: "Our joint replacement rehabilitation program follows evidence-based accelerated recovery protocols to help you return to an active lifestyle faster. We provide pre-operative education (pre-hab), immediate post-operative mobilization, and progressive outpatient therapy tailored to your specific surgical approach and surgeon's protocol.",
+    icon: "Activity",
+    image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80&auto=format",
+    benefits: [
+      "Faster achievement of functional milestones",
+      "Reduced post-operative pain and opioid use",
+      "Improved joint range of motion and strength",
+      "Enhanced balance and fall prevention",
+      "Earlier return to walking without aids",
+      "Lower risk of post-surgical complications",
+      "Long-term joint health and implant longevity guidance",
+    ],
+    process: [
+      { step: 1, title: "Pre-Operative Assessment", description: "Baseline measurements, pre-hab exercises, home preparation guidance, and setting realistic expectations for recovery timeline." },
+      { step: 2, title: "Early Post-Op Mobilization", description: "Day-of-surgery mobilization, gait training with assistive devices, basic exercises, and pain/swelling management (Days 1-14)." },
+      { step: 3, title: "Progressive Outpatient Rehab", description: "Strengthening, ROM progression, gait normalization, stair training, and functional activities (Weeks 2-12)." },
+      { step: 4, title: "Advanced Conditioning & Return", description: "Higher-level balance, agility, sport-specific training, and long-term implant care education for sustained outcomes." },
+    ],
+    faqs: [
+      { question: "How long is the typical recovery after knee/hip replacement?", answer: "Most patients walk independently by 4-6 weeks, resume most activities by 3 months, and achieve maximal improvement by 6-12 months with consistent rehabilitation." },
+      { question: "Do I need therapy before surgery?", answer: "Yes, pre-operative conditioning (pre-hab) significantly improves post-operative outcomes, reduces hospital stay, and accelerates functional recovery." },
+      { question: "Can I return to sports after joint replacement?", answer: "Low-impact activities (swimming, cycling, golf) are encouraged. High-impact sports should be discussed with your surgeon and therapist." },
+    ],
+    category: "post-surgical",
+  },
+  {
+    id: "cupping-therapy",
+    slug: "cupping-therapy",
+    title: "Cupping Therapy",
+    shortDescription: "Traditional myofascial decompression therapy for pain relief and tissue mobility.",
+    fullDescription: "Cupping therapy uses negative pressure suction to decompress soft tissues, increase local blood flow, and release fascial restrictions. Our certified therapists apply dry cupping techniques as an adjunct to manual therapy and exercise, targeting myofascial trigger points, chronic muscle tension, and movement restrictions. It's particularly effective for back pain, shoulder dysfunction, and postural syndromes.",
+    icon: "Circle",
+    image: "https://images.unsplash.com/photo-1588776814546-ec83f1f69b3c?w=800&q=80&auto=format",
+    benefits: [
+      "Reduced muscle tension and trigger point sensitivity",
+      "Improved local circulation and tissue oxygenation",
+      "Release of fascial adhesions and restrictions",
+      "Decreased pain perception through neurophysiological mechanisms",
+      "Enhanced tissue mobility and glide",
+      "Complementary to exercise and manual therapy",
+      "Non-pharmacological pain management option",
+    ],
+    process: [
+      { step: 1, title: "Soft Tissue Assessment", description: "Palpation for trigger points, fascial restrictions, areas of hypersensitivity, and movement dysfunction patterns." },
+      { step: 2, title: "Cupping Application", description: "Strategic placement of silicone or glass cups with controlled suction intensity, using static, dynamic, or flash cupping techniques." },
+      { step: 3, title: "Movement Integration", description: "Active movement with cups in place (dynamic cupping) to enhance tissue glide and neuromuscular re-education." },
+      { step: 4, title: "Post-Treatment Care", description: "Hydration guidance, gentle stretching, and activity modification recommendations for optimal response and minimal soreness." },
+    ],
+    faqs: [
+      { question: "Does cupping leave marks, and are they painful?", answer: "Circular marks (ecchymosis) are common and typically fade within 3-7 days. They are not bruises from trauma but rather indicate areas of stagnation being released. Most patients feel only mild soreness." },
+      { question: "Is cupping therapy safe for everyone?", answer: "Cupping is generally safe but contraindicated over open wounds, infections, varicose veins, deep vein thrombosis, and during pregnancy (certain areas). We screen thoroughly before treatment." },
+      { question: "How many sessions are needed?", answer: "Typically 4-8 sessions over 2-4 weeks for chronic conditions, often combined with exercise therapy for lasting results." },
+    ],
+    category: "alternative-therapy",
+  },
+  {
+    id: "dry-needling",
+    slug: "dry-needling",
+    title: "Dry Needling",
+    shortDescription: "Intramuscular stimulation for myofascial trigger point release and pain modulation.",
+    fullDescription: "Dry needling is a skilled intervention using thin filiform needles to penetrate the skin and stimulate underlying myofascial trigger points, muscular, and connective tissues for the management of neuromusculoskeletal pain and movement impairments. Unlike acupuncture, dry needling is based on Western anatomical and neurophysiological principles. Our certified practitioners use it as part of a comprehensive treatment plan.",
+    icon: "Sparkles",
+    image: "https://images.unsplash.com/photo-1584515933487-779824d29309?w=800&q=80&auto=format",
+    benefits: [
+      "Rapid release of myofascial trigger points",
+      "Reduced local and referred pain patterns",
+      "Improved muscle activation and recruitment",
+      "Enhanced range of motion and flexibility",
+      "Decreased muscle hypertonicity and spasm",
+      "Neurophysiological pain modulation",
+      "Faster recovery when combined with exercise",
+    ],
+    process: [
+      { step: 1, title: "Trigger Point Identification", description: "Comprehensive palpation examination to locate active and latent trigger points, taut bands, and referred pain patterns." },
+      { step: 2, title: "Precision Needling", description: "Sterile, single-use filiform needles inserted into trigger points with specific techniques (pistoning, winding, or static) to elicit local twitch response." },
+      { step: 3, title: "Immediate Re-Assessment", description: "Post-needling evaluation of ROM, pain levels, muscle tone, and functional movement to confirm treatment effect." },
+      { step: 4, title: "Reinforcement with Exercise", description: "Prescription of specific corrective exercises, stretches, and movement retraining to maintain gains and prevent recurrence." },
+    ],
+    faqs: [
+      { question: "Is dry needling the same as acupuncture?", answer: "No. While both use similar needles, dry needling targets myofascial trigger points based on Western anatomy and neurophysiology, whereas acupuncture follows Traditional Chinese Medicine meridian theory." },
+      { question: "Does dry needling hurt?", answer: "You may feel a brief ache or cramping sensation (local twitch response) when the needle releases a trigger point. Most patients describe it as a 'good hurt' followed by immediate relief." },
+      { question: "How soon will I see results?", answer: "Many patients experience immediate pain reduction and improved mobility after the first session, with cumulative benefits over 3-6 treatments." },
+    ],
+    category: "pain-management",
+  },
+  {
+    id: "pain-management",
+    slug: "pain-management",
+    title: "Pain Management",
+    shortDescription: "Multimodal, evidence-based approach to acute and chronic pain conditions.",
+    fullDescription: "Our comprehensive pain management program addresses the complex biopsychosocial nature of pain through a combination of manual therapy, therapeutic exercise, pain neuroscience education, and modality-based interventions. We treat conditions including chronic low back pain, neck pain, osteoarthritis, fibromyalgia, neuropathic pain, and post-surgical pain syndromes. Our goal is to reduce pain, improve function, and empower self-management.",
+    icon: "HeartPulse",
+    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80&auto=format",
+    benefits: [
+      "Reduced pain intensity and frequency",
+      "Decreased reliance on pain medications",
+      "Improved physical function and activity tolerance",
+      "Better sleep quality and mood",
+      "Enhanced understanding of pain mechanisms",
+      "Self-management skills for long-term control",
+      "Return to valued life activities and work",
+    ],
+    process: [
+      { step: 1, title: "Comprehensive Pain Assessment", description: "Detailed history, pain mapping, validated outcome measures, psychosocial screening, and functional capacity evaluation." },
+      { step: 2, title: "Multimodal Treatment Plan", description: "Individualized combination of manual therapy, graded exercise, pain education, cognitive-behavioral strategies, and modalities (TENS, heat/ice, ultrasound)." },
+      { step: 3, title: "Active Rehabilitation", description: "Progressive loading, movement retraining, pacing strategies, and functional task simulation to build confidence and capacity." },
+      { step: 4, title: "Long-Term Self-Management", description: "Personalized home program, flare-up management plan, lifestyle modification, and periodic follow-up for sustained outcomes." },
+    ],
+    faqs: [
+      { question: "Can chronic pain really be managed without medication?", answer: "Yes. Research shows multimodal physiotherapy (exercise + education + manual therapy) is as effective as medication for many chronic pain conditions, with fewer side effects and longer-lasting benefits." },
+      { question: "What is pain neuroscience education?", answer: "It's teaching you how the nervous system processes pain, helping you understand why you hurt and reducing fear-avoidance behaviors that perpetuate the pain cycle." },
+      { question: "How long does the program take?", answer: "Typically 8-12 weeks for chronic conditions, with weekly sessions tapering to biweekly. Some patients benefit from ongoing maintenance visits." },
+    ],
+    category: "pain-management",
+  },
+];
+
+export const servicesByCategory = {
+  "neuro-rehab": services.filter((s) => s.category === "neuro-rehab"),
+  "musculoskeletal": services.filter((s) => s.category === "musculoskeletal"),
+  "post-surgical": services.filter((s) => s.category === "post-surgical"),
+  "alternative-therapy": services.filter((s) => s.category === "alternative-therapy"),
+  "pain-management": services.filter((s) => s.category === "pain-management"),
+};
+
+export const serviceCategories = [
+  { id: "neuro-rehab", label: "Neuro Rehabilitation" },
+  { id: "musculoskeletal", label: "Musculoskeletal" },
+  { id: "post-surgical", label: "Post-Surgical Rehab" },
+  { id: "alternative-therapy", label: "Alternative Therapy" },
+  { id: "pain-management", label: "Pain Management" },
+];
+
+export function getServiceBySlug(slug: string) {
+  return services.find((s) => s.slug === slug) || null;
+}
+
+export function getFeaturedServices(count: number = 3) {
+  return services.slice(0, count);
+}
